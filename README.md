@@ -39,15 +39,20 @@ or `dist\`**: they contain files derived from the game.
 Run `build\pyramidbloxx.exe`. The arrows move, Enter or Space drops a block, F1 and F2 (or Esc) are the phone's soft
 keys, and F11 toggles full screen. The mouse works too. All options: [`engine/docs/LCDUI.md`](engine/docs/LCDUI.md).
 
-### Secret code: 2624368
+### Secret code: 2624368 (ANCIENT)
 
 The original game hides a cheat code. The code is part of the game itself; the port adds nothing.
 
-- **Where**: on any menu screen (the main menu, a submenu or the pause menu), not while playing.
-- **What to type**: `2 6 2 4 3 6 8` on the number keys. On the PC keyboard the letters act as the phone keypad, so
-  any word on those keys works, for example `A M B I E N T` (`--letter-keys 0` turns that off). Any other key
-  starts the code over. There is no time limit.
-- **Confirmation**: the game shows *Cheats Enabled*.
+- **Where**: best on the main menu. It works on any menu screen (a submenu, the pause menu too), not while playing.
+- **What to type**: `2 6 2 4 3 6 8`, or simply `A N C I E N T` on the PC keyboard (the letters act as the phone
+  keypad; `--letter-keys 0` turns that off). The number row and the numeric keypad both work, with Num Lock on or
+  off; the arrow keys do not. Any other key except the soft keys starts the code over. No time limit, but type at
+  an ordinary pace: the game reads one key per frame and can miss keys typed in a quick burst.
+- **The word**: the game stores only the digits. *ANCIENT* is just an easy way to remember them (the story speaks
+  of the Ancient Gods); any word on the same keys works the same, for example *AMBIENT*.
+- **Confirmation**: the game shows *Cheats Enabled*. Press the right soft key (F2 or Esc) to go back.
+- **Side effect**: on a menu the keys 2 and 8 also move the highlight, and 4 and 6 change the highlighted setting.
+  On the pause menu, typing the code also switches Vibration and can change the Volume; check them afterwards.
 - **Effect**: in Quick Game, `*` climbs up to ten floors and `#` adds 100 points. In Build Empire, `*` on the map
   unlocks every site and block, and `*` and `#` become building shortcuts. `0` pauses a game in progress.
 - **But**: nothing is saved (neither the empire nor the high scores). Earlier saves stay as they were. The code
