@@ -36,8 +36,29 @@ or `dist\`**: they contain files derived from the game.
 
 ## Playing
 
-Run `build\pyramidbloxx.exe`. The arrows move, Enter or Space drops a block, F1 and F2 (or Esc) are the phone's soft
-keys, and F11 toggles full screen. The mouse works too. All options: [`engine/docs/LCDUI.md`](engine/docs/LCDUI.md).
+Run `build\pyramidbloxx.exe`. Everything can be played with the mouse alone or with the keyboard alone.
+
+### Controls
+
+The game always asks a yes-or-no question: one key and one mouse button say **yes**, another key and button
+say **no**. Where you click does not matter.
+
+| Action | Mouse | Keyboard |
+|---|---|---|
+| **Yes**: confirm, choose the highlighted menu item, answer "Yes", drop the block | left click | Enter |
+| **No**: back, answer "No", pause the game | right click | Backspace (also Esc or F2) |
+| Move through menus | wheel up / down | arrows up / down |
+| Change a setting (Volume, Vibration...) | — | arrows left / right |
+| Drop the block (the game only) | left click | Space (also Enter) |
+| Full screen on / off | — | F11 |
+
+- "Yes" presses the centre key of the phone. Pyramid Bloxx treats it like its left soft key everywhere (*Select*,
+  *Yes*, *OK*...), so it also answers the sound question at start-up and confirms in menus and messages.
+- In the main menu "No" is the game's own *Exit* command: the game asks *Exit game*, and "No" again goes back.
+- The game never asks for a name: high scores are saved under its default name.
+- Phone keys, if you want them: the digits `0`–`9`, `*`, `#`, F1 (left soft key), F2 (right soft key); the letters
+  act as the phone keypad (ABC = 2, DEF = 3...).
+- Options (window size, `--mouse 0` to ignore the mouse, and more): [`engine/docs/LCDUI.md`](engine/docs/LCDUI.md).
 
 ### Secret code: 2624368 (ANCIENT)
 
