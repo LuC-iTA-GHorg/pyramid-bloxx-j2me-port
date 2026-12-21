@@ -59,6 +59,10 @@ say **no**. Where you click does not matter.
 - Phone keys, if you want them: the digits `0`–`9`, `*`, `#`, F1 (left soft key), F2 (right soft key); the letters
   act as the phone keypad (ABC = 2, DEF = 3...).
 - Options (window size, `--mouse 0` to ignore the mouse, and more): [`engine/docs/LCDUI.md`](engine/docs/LCDUI.md).
+- **Touch builds** of the game (other JARs than 1.0.40, which `build.bat` does not accept today) take the left button
+  as the finger: you tap menu items, soft key labels and buttons where they are drawn. The right button, the wheel
+  and the keyboard work as above. In the Digital Chocolate touch build Quick Game ignores taps on the field (drop
+  the block with Space or Enter); adaptations by third parties turn the screen into an invisible 3 × 4 keypad.
 
 ### Secret code: 2624368 (ANCIENT)
 
