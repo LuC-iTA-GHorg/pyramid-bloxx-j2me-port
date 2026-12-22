@@ -39,17 +39,20 @@ vendor are the same share their saved games, as on a phone.
 
 ### Tested versions
 
-The version is written in the answer of `build.bat`. "Tried" means a short test: the game starts, and a game can be played.
+The version is written in the answer of `build.bat`. The copies marked **Compatible** had a short test: the game starts, and a
+game can be played.
 
-| Version | Copies tried | Answer of `build.bat` today |
+| Version | Different copies | Answer of `build.bat` |
 |---|---|---|
 | Pyramid Bloxx 1.0.40, the copy this port was made with | 1 | **Compatible** |
-| Pyramid Bloxx 1.0.40, copies for other phones, also with touch controls or changed by third parties | several | *Not tested* (not in the list yet) |
-| Pyramid Bloxx 1.0.42 | 1 | *Not tested* (not in the list yet) |
-| Pyramid Bloxx 1.0.82 | 3 | *Not tested* (not in the list yet) |
-| Pyramid Bloxx 1.0, a touch version by a third party | 1 | *Not tested* (not in the list yet) |
+| Pyramid Bloxx 1.0.40, copies for other phones, also with touch controls or changed by third parties | 10 | **Compatible** |
+| Pyramid Bloxx 1.0.42 | 1 | **Compatible** |
+| Pyramid Bloxx 1.0.82 | 1 | **Compatible** |
+| Pyramid Bloxx 1.0, a touch version by a third party | 1 | **Compatible** |
+| Pyramid Bloxx 1.2.14 | 2 | **Not compatible**: it uses a sound control that the port does not have |
+| Pyramid Bloxx 1.2.38 | 1 | **Not compatible**: the same reason |
 
-Copies that are *not in the list yet* were tried too, but `build.bat` cannot recognize them for now: answer `y`.
+Two files with the same game inside count as one copy, whatever their names. A copy that is not in this table gets *Not tested*.
 
 ## Status
 

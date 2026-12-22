@@ -1,6 +1,22 @@
 # Copies of the game that build.bat recognizes. Format: engine\docs\JAR-CHECK.md. Nothing of the game is in this file.
 # tested | <fingerprint of the game files, or SHA-256 of the JAR> | <game and version>
-tested | 8641a86124557e7a1a86f8668162569b44f767168bc9bc30d7956f1c92cccb02 | Pyramid Bloxx, version 1.0.40
+tested | cf76b3c8a6ea0a03880ea7dafecff7353f1f9976477aa4cc59f9a1f6ee3bd2a0 | Pyramid Bloxx, version 1.0 (touch, adapted by JRPirata)
+tested | 6119b49aeb68b8fb9f7aaa18f526b47a834429fd39bf1864c85ab29f582fd923 | Pyramid Bloxx, version 1.0.40
+tested | 8a2a793c07f048ad16304b0f99529d374fafd9d6da93cb8d46c7f693339a58c1 | Pyramid Bloxx, version 1.0.40
+tested | 96d5af282c9ab5b3c18b349ec7472b55d46445464174452aeddb6ebdede68e6e | Pyramid Bloxx, version 1.0.40
+tested | 97a1088dc272cd77c5e66f3a0e375be36d659d7ee35b6a6fe98c32d28e06d06a | Pyramid Bloxx, version 1.0.40
+tested | c6725b92c13ffd920a3854694e2b5dced9b2f07070acd6e351482717c45ccd94 | Pyramid Bloxx, version 1.0.40
+tested | 5560d42e732a95346069cf84e334a180ae2b8198805ce8653f1820cf48c0224c | Pyramid Bloxx, version 1.0.40 (adapted with JAM)
+tested | c20478f7925a56e1a6bcd0bf67e9931c068cfe0c48304fce934b46d942f35a97 | Pyramid Bloxx, version 1.0.40 (for 320x240 screens)
+tested | cf76f263adcf46744b3d562220f78d932947055a550d623c30ffb643506b7c1e | Pyramid Bloxx, version 1.0.40 (the copy this port was made with)
+tested | a8d4a16f23dcd77f1884a49096981fc358d58c964ea202276347f8b17b92130a | Pyramid Bloxx, version 1.0.40 (touch)
+tested | fe873fbf8f59e1f25193f4d6818db2a72ef2c691c304d42fa92484da5712c9f3 | Pyramid Bloxx, version 1.0.40 (touch)
+tested | ffe5a18ff8b22f9914432f7c82d1e3067eac3b7dd33a97caea175bbb76bb2cf8 | Pyramid Bloxx, version 1.0.40 (touch)
+tested | 6d24cbac0a322aee241d9a1936e1dd7ab015fd6de5da6fc594fa7a978c5594de | Pyramid Bloxx, version 1.0.42
+tested | 7475de2b53877b10db44d07bf57a1d82d072eab69a71e1191ac0b0bf6514b77c | Pyramid Bloxx, version 1.0.82
+
+# refuse-uses | <class that the engine lacks> | <reason>
+refuse-uses | javax/microedition/media/control/RateControl | it uses a sound control of the phone that this port does not have.
 
 # other | <game> | <class of its MIDlet> | <files it always has> | <address of its port>
 other | Tower Bloxx | House | r0 l0 | https://github.com/LuC-iTA-GHorg/tower-bloxx-j2me-port
