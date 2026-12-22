@@ -70,13 +70,13 @@ features (online scores, SMS) always fail, as on a phone without network.
 - The path of this folder cannot contain `&`, `%`, `^` or `;`. The path of the JAR can.
 - The tools go into `engine\tools\` (GCC, SDL2, a SoundFont). `build.bat` shows every URL, size and SHA-256 first, and
   installs nothing on the system.
-- `make_dist.bat` gathers a playable folder in `dist\`. **Do not publish `build\` or `dist\`**: they contain files derived
+- `make_dist.bat` copies the four files needed to play, with a short note, into `dist\`. **Do not publish `build\` or `dist\`**: they contain files derived
   from the game.
 - How a copy is recognized: [`engine/docs/JAR-CHECK.md`](engine/docs/JAR-CHECK.md); the list is [`versions.txt`](versions.txt).
 
 ## Playing
 
-Run `build\pyramidbloxx.exe`. Everything can be played with the mouse alone or with the keyboard alone.
+Run `build\pyramidbloxx.exe`, or the same file where you moved it. Everything can be played with the mouse alone or with the keyboard alone.
 
 ### Controls
 
