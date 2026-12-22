@@ -1,0 +1,6 @@
+# Copies of the game that build.bat recognizes. Format: engine\docs\JAR-CHECK.md. Nothing of the game is in this file.
+# tested | <fingerprint of the game files, or SHA-256 of the JAR> | <game and version>
+tested | 8641a86124557e7a1a86f8668162569b44f767168bc9bc30d7956f1c92cccb02 | Pyramid Bloxx, version 1.0.40
+
+# other | <game> | <class of its MIDlet> | <files it always has> | <address of its port>
+other | Tower Bloxx | House | r0 l0 | https://github.com/LuC-iTA-GHorg/tower-bloxx-j2me-port

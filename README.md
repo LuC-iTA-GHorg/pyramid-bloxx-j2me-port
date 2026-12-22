@@ -11,28 +11,62 @@ The game logic is the original one, not a remake, so the game plays like the pho
 > **You need your own copy of the original game.** This repository contains **no game data, no original code,
 > no decompiled code and no original assets** (see [Notice and license](#notice-and-license)).
 
+## How to play
+
+You need 64-bit Windows 10 or 11, [git](https://git-scm.com/download/win), and your own copy of the game: a `.jar` file, with
+any name.
+
+1. Get the port: open a Command Prompt and type
+
+   ```bat
+   git clone --recursive https://github.com/LuC-iTA-GHorg/pyramid-bloxx-j2me-port.git
+   ```
+
+   (*Download ZIP* on this page is not enough: it leaves out the engine.)
+2. Open the new folder `pyramid-bloxx-j2me-port`, **drag your JAR and drop it on `build.bat`**.
+3. Read the answer. It comes in a moment, before anything is downloaded:
+
+   | Answer | Meaning | What to do |
+   |---|---|---|
+   | **Compatible** | this copy was tested with the port | nothing, the build goes on |
+   | **Not tested** | it is Pyramid Bloxx, but a copy not in the list | type `y` to try it (it may work, or only in part, or not at all), Enter to stop |
+   | **Not compatible** | another game, a version that cannot work, or a damaged file | read the reason and the advice below it |
+4. The first time, it lists the build tools it needs (about 100 MB) and asks before it downloads them. Type `y`.
+5. When it says `OK`, start `build\pyramidbloxx.exe`.
+
+To play another copy of the game, drop that one on `build.bat`: it takes the place of the first. Copies whose name and
+vendor are the same share their saved games, as on a phone.
+
+### Tested versions
+
+The version is written in the answer of `build.bat`. "Tried" means a short test: the game starts, and a game can be played.
+
+| Version | Copies tried | Answer of `build.bat` today |
+|---|---|---|
+| Pyramid Bloxx 1.0.40, the copy this port was made with | 1 | **Compatible** |
+| Pyramid Bloxx 1.0.40, copies for other phones, also with touch controls or changed by third parties | several | *Not tested* (not in the list yet) |
+| Pyramid Bloxx 1.0.42 | 1 | *Not tested* (not in the list yet) |
+| Pyramid Bloxx 1.0.82 | 3 | *Not tested* (not in the list yet) |
+| Pyramid Bloxx 1.0, a touch version by a third party | 1 | *Not tested* (not in the list yet) |
+
+Copies that are *not in the list yet* were tried too, but `build.bat` cannot recognize them for now: answer `y`.
+
 ## Status
 
 **Work in progress.** The game builds and runs, with menus, sound and saves; Quick Game plays. Still to do: a full
 pass of Build Empire and a comparison with the original on an emulator. The game never goes online: network
 features (online scores, SMS) always fail, as on a phone without network.
 
-## Building
+## Building: details
 
-You need Windows 10 or 11 (64-bit), git, and the JAR of version 1.0.40 (`pyramidblo_s4v92x6z.jar`). `build.bat`
-checks its SHA-256 (`8641a86124557e7a1a86f8668162569b44f767168bc9bc30d7956f1c92cccb02`).
-
-```bat
-git clone --recursive https://github.com/LuC-iTA-GHorg/pyramid-bloxx-j2me-port.git
-cd pyramid-bloxx-j2me-port
-rem copy your JAR here (or set GAME_DATA to its folder), then:
-build.bat
-```
-
-The first time, `build.bat` offers to download the portable build tools into `engine\tools\` (GCC, SDL2, a
-SoundFont; about 100 MB). It lists every URL, size and SHA-256 first, and installs nothing on the system.
-Output: `build\pyramidbloxx.exe`. `make_dist.bat` gathers a playable folder in `dist\`. **Do not publish `build\`
-or `dist\`**: they contain files derived from the game.
+- Instead of dropping the JAR you can copy it into this folder, or set `GAME_DATA` to its folder, and start `build.bat`;
+  or type `build.bat "path of the JAR"`. If there are several games in the folder, it asks you to drop one.
+- The path of this folder cannot contain `&`, `%`, `^` or `;`. The path of the JAR can.
+- The tools go into `engine\tools\` (GCC, SDL2, a SoundFont). `build.bat` shows every URL, size and SHA-256 first, and
+  installs nothing on the system.
+- `make_dist.bat` gathers a playable folder in `dist\`. **Do not publish `build\` or `dist\`**: they contain files derived
+  from the game.
+- How a copy is recognized: [`engine/docs/JAR-CHECK.md`](engine/docs/JAR-CHECK.md); the list is [`versions.txt`](versions.txt).
 
 ## Playing
 
@@ -59,7 +93,7 @@ say **no**. Where you click does not matter.
 - Phone keys, if you want them: the digits `0`–`9`, `*`, `#`, F1 (left soft key), F2 (right soft key); the letters
   act as the phone keypad (ABC = 2, DEF = 3...).
 - Options (window size, `--mouse 0` to ignore the mouse, and more): [`engine/docs/LCDUI.md`](engine/docs/LCDUI.md).
-- **Touch builds** of the game (other JARs than 1.0.40, which `build.bat` does not accept today) take the left button
+- **Touch builds** of the game (some of the other versions) take the left button
   as the finger: you tap menu items, soft key labels and buttons where they are drawn. The right button, the wheel
   and the keyboard work as above. In the Digital Chocolate touch build Quick Game ignores taps on the field (drop
   the block with Space or Enter); adaptations by third parties turn the screen into an invisible 3 × 4 keypad.
@@ -91,7 +125,7 @@ with, endorsed by or sponsored by** Digital Chocolate, Inc., Sumea or any later 
 owners, mentioned only to identify the game this port is compatible with. To use this software you must own the
 original game.
 
-This repository holds only build scripts and this file; the engine (`engine\`, a separate repository) is written
+This repository holds only build scripts, the list of tested versions and this file; the engine (`engine\`, a separate repository) is written
 from scratch.
 
 No license has been chosen yet for the code of this project: until then, all rights are reserved by its
