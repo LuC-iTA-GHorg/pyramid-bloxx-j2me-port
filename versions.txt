@@ -14,9 +14,9 @@ tested | fe873fbf8f59e1f25193f4d6818db2a72ef2c691c304d42fa92484da5712c9f3 | Pyra
 tested | ffe5a18ff8b22f9914432f7c82d1e3067eac3b7dd33a97caea175bbb76bb2cf8 | Pyramid Bloxx, version 1.0.40 (touch)
 tested | 6d24cbac0a322aee241d9a1936e1dd7ab015fd6de5da6fc594fa7a978c5594de | Pyramid Bloxx, version 1.0.42
 tested | 7475de2b53877b10db44d07bf57a1d82d072eab69a71e1191ac0b0bf6514b77c | Pyramid Bloxx, version 1.0.82
-
-# refuse-uses | <class that the engine lacks> | <reason>
-refuse-uses | javax/microedition/media/control/RateControl | it uses a sound control of the phone that this port does not have.
+tested | b9dff4cde9cde12b720cad513ac8866c464d5352cad060862bbb60ea0fbaf8ba | Pyramid Bloxx, version 1.2.14
+tested | f34c6725d874987d66ec247dc5d3c0875fd0877dd42cd249ee68624f0837576d | Pyramid Bloxx, version 1.2.14
+tested | 4b60fadf2a8e290300ddc7388c7f148d972fbe03970b5156aca07f79e78ce607 | Pyramid Bloxx, version 1.2.38
 
 # other | <game> | <class of its MIDlet> | <files it always has> | <address of its port>
 other | Tower Bloxx | House | r0 l0 | https://github.com/LuC-iTA-GHorg/tower-bloxx-j2me-port

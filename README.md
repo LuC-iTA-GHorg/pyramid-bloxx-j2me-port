@@ -49,8 +49,8 @@ game can be played.
 | Pyramid Bloxx 1.0.42 | 1 | **Compatible** |
 | Pyramid Bloxx 1.0.82 | 1 | **Compatible** |
 | Pyramid Bloxx 1.0, a touch version by a third party | 1 | **Compatible** |
-| Pyramid Bloxx 1.2.14 | 2 | **Not compatible**: it uses a sound control that the port does not have |
-| Pyramid Bloxx 1.2.38 | 1 | **Not compatible**: the same reason |
+| Pyramid Bloxx 1.2.14, with touch controls | 2 | **Compatible** |
+| Pyramid Bloxx 1.2.38 (made for 240×400 phones), with touch controls | 1 | **Compatible** |
 
 Two files with the same game inside count as one copy, whatever their names. A copy that is not in this table gets *Not tested*.
 
@@ -98,8 +98,10 @@ say **no**. Where you click does not matter.
 - Options (window size, `--mouse 0` to ignore the mouse, and more): [`engine/docs/LCDUI.md`](engine/docs/LCDUI.md).
 - **Touch builds** of the game (some of the other versions) take the left button
   as the finger: you tap menu items, soft key labels and buttons where they are drawn. The right button, the wheel
-  and the keyboard work as above. In the Digital Chocolate touch build Quick Game ignores taps on the field (drop
-  the block with Space or Enter); adaptations by third parties turn the screen into an invisible 3 × 4 keypad.
+  and the keyboard work as above. In the Digital Chocolate 1.0.40 touch build Quick Game ignores taps on the field
+  (drop the block with Space or Enter), in 1.2.14 and 1.2.38 a tap drops it; adaptations by third parties turn the
+  screen into an invisible 3 × 4 keypad.
+- The 1.2.38 build starts at 240×320 like the others; `pyramidbloxx.exe --screen 240x400` gives it the tall screen.
 
 ### Secret code: 2624368 (ANCIENT)
 
